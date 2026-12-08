@@ -78,6 +78,17 @@ pytest tests/test_question.py -v
 
 Toplam **21 test**. Hepsi PASS olunca projen tamam.
 
+### 📤 Skoru Kaizu'ya Gönder
+
+1. `kaizu_config.py` dosyasında `USER_ID = 0` satırına kendi Kaizu user_id'ni yaz (Profile → Settings → User ID). `PROJECT_ID`'ye dokunma.
+2. Skor göndermek için tüm testleri toplu çalıştır:
+
+```bash
+python tests/test_question.py
+```
+
+Bu komut tüm testleri çalıştırır, **passed/total oranını otomatik Kaizu'ya gönderir** ve "✅ Skor gönderildi" yazar. `python watch.py` ve `pytest -v` skor **göndermez**, onları geliştirme sırasında kullan.
+
 ## 💡 İpuçları ve Beklenen Sonuçlar
 
 ### Polinom Derece Seçimi
